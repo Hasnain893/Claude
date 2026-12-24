@@ -1,0 +1,7 @@
+pixel-*/*.svg
+pixel-*/kept/
+pixel-*/start.js
+pixel-*/index.html
+pixel-*/preview.json
+pixel-*/review.json
+pixel-*/.rounds.json
